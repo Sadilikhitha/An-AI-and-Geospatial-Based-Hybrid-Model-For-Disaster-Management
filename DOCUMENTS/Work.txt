@@ -1,0 +1,43 @@
+Service Provider
+
+Login,
+Train & Test Data Sets, 
+View Trained and Tested Accuracy in Bar Chart, 
+View Trained and Tested Accuracy Results, 
+View Detection Of Geospatial Analysis for Disaster, 
+View Detection Of Geospatial Analysis for Disaster Ratio, 
+Download Predicted Data Sets, 
+View Detection Of Geospatial Analysis for Disaster Ratio Results, 
+View All Remote Users. 
+
+
+Remote User
+
+
+REGISTER AND LOGIN,
+Detection Of Geospatial Analysis for Disaster Status,
+VIEW YOUR PROFILE. 
+
+
+Members
+
+
+Fid	
+EDate	
+ETime	
+Latitude	
+Longitude	
+Type	
+Depth	
+Depth_Error	
+Depth_Seismic_Stations	
+Magnitude	
+Magnitude_Type	
+Azimuthal_Gap	
+Root_Mean_Square	
+EID	
+Source	
+Location_Source	
+Magnitude_Source	
+Status
+Prediction

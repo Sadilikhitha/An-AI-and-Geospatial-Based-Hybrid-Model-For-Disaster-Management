@@ -1,0 +1,126 @@
+/* Background image with overlay */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+
+    background: url("/static/flood.jpg") no-repeat center center/cover;
+    height: 100vh;
+}
+
+/* Dark overlay */
+body::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: -1;
+}
+
+/* Main container */
+.login-container {
+    width: 800px;
+    height: 450px;
+    margin: 80px auto;
+    display: flex;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 0px 15px black;
+}
+
+/* Left panel */
+.left-panel {
+    width: 40%;
+    background: linear-gradient(to bottom, #4facfe, #00f2fe);
+    color: white;
+    text-align: center;
+    padding-top: 100px;
+}
+
+.left-panel h2 {
+    margin-bottom: 10px;
+}
+
+.login-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: white;
+    color: black;
+    border-radius: 20px;
+    text-decoration: none;
+}
+
+/* Right panel */
+.right-panel {
+    width: 60%;
+    background: white;
+    padding: 40px;
+    text-align: center;
+}
+
+.right-panel input {
+    width: 80%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid gray;
+}
+
+/* Login button */
+.right-panel input[type="submit"] {
+    background: #4facfe;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.right-panel input[type="submit"]:hover {
+    background: #00c6ff;
+}
+
+/* Register link */
+.right-panel a {
+    color: blue;
+}
+
+.emergency-section {
+    background: #f4f6fb;
+    padding: 50px 20px;
+}
+
+/* SAME LAYOUT AS YOUR IMAGE */
+.card-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+/* MATCHING CARD DESIGN */
+.feature-card {
+    background: #f1f3f6;   /* light grey like your image */
+    width: 300px;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.feature-card h3 {
+    color: #5a67d8;   /* blue heading */
+    margin-bottom: 15px;
+}
+
+.feature-card p {
+    color: #333;
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+/* HOVER EFFECT (same feel) */
+.feature-card:hover {
+    transform: translateY(-5px);
+}

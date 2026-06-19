@@ -1,0 +1,54 @@
+A Hybrid Prediction Model Integrating Artificial Intelligence and Geospatial Analysis for Disaster Management
+
+Flood prediction, earthquake damage assessment, convolutional neural networks, disaster
+response optimization.
+
+
+IEEE Transaction Access on Deep and Machine Learning,Volume:13,Issue Date:14.March.2025
+
+A_Hybrid_Prediction_Model
+
+
+a_hybrid_prediction_model
+
+
+
+detect_geospatial_analysis_for_disaster
+
+
+
+Detection Of Geospatial Analysis for Disaster
+
+
+Detection_Of_Geospatial_Analysis_for_Disaster
+
+
+Prediction_Of_Geospatial_Analysis_for_Disaster
+
+
+
+Members
+--------
+
+
+Fid	
+EDate	
+ETime	
+Latitude	
+Longitude	
+Type	
+Depth	
+Depth_Error	
+Depth_Seismic_Stations	
+Magnitude	
+Magnitude_Type	
+Azimuthal_Gap	
+Root_Mean_Square	
+EID	
+Source	
+Location_Source	
+Magnitude_Source	
+Status
+Prediction
+
+

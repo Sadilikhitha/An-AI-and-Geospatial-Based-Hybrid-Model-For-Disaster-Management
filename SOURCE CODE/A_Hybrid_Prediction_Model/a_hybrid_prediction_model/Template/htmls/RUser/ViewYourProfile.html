@@ -1,0 +1,145 @@
+{% extends 'RUser/Header.html' %}
+{% load static %}
+
+{% block userblock %}
+
+<style>
+
+/* BACKGROUND */
+body {
+    margin: 0;
+    font-family: Arial;
+    background: url("{% static 'images/bgd.png' %}") no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* DARK OVERLAY */
+body::before {
+    content: "";
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+
+/* MAIN PROFILE SECTION */
+.profile-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 120px;   /* increase spacing from header */
+    position: relative;
+    z-index: 2;
+}
+.profile-card, .info-card {
+    position: relative;
+    z-index: 3;
+}
+
+/* LEFT CARD */
+.profile-card {
+    width: 280px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* IMAGE */
+.profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+/* RIGHT CARD */
+.info-card {
+    width: 500px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* ROW */
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+/* MARQUEE (same as login page) */
+.marquee {
+    position: relative;        /* remove fixed */
+    margin-top: 80px;          /* space from profile */
+    display: flex;
+    justify-content: center;   /* center cards */
+    flex-wrap: wrap;           /* go to next line if needed */
+    gap: 20px;                 /* spacing between cards */
+    background: transparent;   /* remove black strip */
+    padding: 20px;
+}
+
+.track {
+    display: flex;
+    width: max-content;
+    animation: scroll 20s linear infinite;
+}
+
+.card {
+    background: #0081cc;   /* dark orange */
+    color: white;
+    padding: 15px;
+    margin: 0 15px;
+    border-radius: 10px;
+    min-width: 200px;
+    text-align: center;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
+}
+
+/* 👇 ADD THIS JUST BELOW .card */
+.card:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+@keyframes scroll {
+    0% { transform: translateX(100%); }
+    100% { transform: translateX(-100%); }
+}
+
+</style>
+
+
+
+<!-- PROFILE SECTION -->
+<div class="profile-wrapper">
+
+    <!-- LEFT -->
+    <div class="profile-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" class="profile-img">
+        <h3>{{object.username}}</h3>
+        <p><b>Mobile:</b> {{object.phoneno}}</p>
+        <p><b>Email:</b> {{object.email}}</p>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="info-card">
+        <h3>General Information</h3>
+
+        <div class="info-row"><span>Gender</span><span>{{object.gender}}</span></div>
+        <div class="info-row"><span>Address</span><span>{{object.address}}</span></div>
+        <div class="info-row"><span>Country</span><span>{{object.country}}</span></div>
+        <div class="info-row"><span>State</span><span>{{object.state}}</span></div>
+        <div class="info-row"><span>City</span><span>{{object.city}}</span></div>
+    </div>
+
+</div>
+
+
+
+{% endblock %}

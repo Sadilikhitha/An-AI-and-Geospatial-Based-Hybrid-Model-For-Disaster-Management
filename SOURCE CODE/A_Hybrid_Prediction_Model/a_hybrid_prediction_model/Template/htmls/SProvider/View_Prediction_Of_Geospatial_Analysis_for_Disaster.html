@@ -1,0 +1,151 @@
+{% extends 'SProvider/Header.html' %}
+{% block researchblock %}
+
+<link rel="icon" href="images/icon.png" type="image/x-icon" />
+
+<link href="https://fonts.googleapis.com/css?family=Righteous" rel="stylesheet">
+
+<style>
+
+/* Background */
+body {
+    background: #f4f6f9;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Container */
+.container-fluid {
+    padding: 40px;
+}
+
+.container {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* Title */
+.title {
+    color: #4e73df;
+    font-size: 22px;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* 🔥 SCROLL BOX */
+.tweettext {
+    width: 100%;
+    max-width: 100%;
+    height: 400px;
+    overflow-x: auto;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+/* TABLE */
+.tweettext table {
+    border-collapse: collapse;
+    width: max-content;     /* 🔥 key for horizontal scroll */
+    min-width: 100%;
+}
+
+/* HEADER */
+.tweettext th {
+    background: linear-gradient(45deg, #4e73df, #224abe);
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+/* DATA */
+.tweettext td {
+    padding: 10px;
+    text-align: center;
+    color: #333;
+    border-bottom: 1px solid #eee;
+}
+
+/* Prevent text break */
+.tweettext th, 
+.tweettext td {
+    white-space: nowrap;
+}
+
+/* Row styling */
+.tweettext tr:nth-child(even) {
+    background: #f9fbff;
+}
+
+.tweettext tr:hover {
+    background: #eef3ff;
+}
+
+</style>
+
+<div class="container-fluid">
+    <div class="container">
+
+        <p class="title">View Detection Of Geospatial Analysis for Disaster Details</p>
+
+        <div class="tweettext">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Fid</th>
+                        <th>EDate</th>
+                        <th>ETime</th>
+                        <th>Latitude</th>
+                        <th>Longitude</th>
+                        <th>Type</th>
+                        <th>Depth</th>
+                        <th>Depth_Error</th>
+                        <th>Depth_Seismic_Stations</th>
+                        <th>Magnitude</th>
+                        <th>Magnitude_Type</th>
+                        <th>Azimuthal_Gap</th>
+                        <th>Root_Mean_Square</th>
+                        <th>EID</th>
+                        <th>Source</th>
+                        <th>Location_Source</th>
+                        <th>Magnitude_Source</th>
+                        <th>Prediction</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                {% for object in list_objects %}
+                    <tr>
+                        <td>{{object.Fid}}</td>
+                        <td>{{object.EDate}}</td>
+                        <td>{{object.ETime}}</td>
+                        <td>{{object.Latitude}}</td>
+                        <td>{{object.Longitude}}</td>
+                        <td>{{object.Type}}</td>
+                        <td>{{object.Depth}}</td>
+                        <td>{{object.Depth_Error}}</td>
+                        <td>{{object.Depth_Seismic_Stations}}</td>
+                        <td>{{object.Magnitude}}</td>
+                        <td>{{object.Magnitude_Type}}</td>
+                        <td>{{object.Azimuthal_Gap}}</td>
+                        <td>{{object.Root_Mean_Square}}</td>
+                        <td>{{object.EID}}</td>
+                        <td>{{object.Source}}</td>
+                        <td>{{object.Location_Source}}</td>
+                        <td>{{object.Magnitude_Source}}</td>
+                        <td>{{object.Prediction}}</td>
+                    </tr>
+                {% endfor %}
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}

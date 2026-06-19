@@ -1,0 +1,109 @@
+{% extends 'SProvider/Header.html' %}
+{% block researchblock %}
+
+<link rel="icon" href="images/icon.png" type="image/x-icon" />
+
+<link href="https://fonts.googleapis.com/css?family=Righteous" rel="stylesheet">
+
+<style>
+    body {
+        background-color: #bdc5d9;
+    }
+
+    .container-fluid {
+        padding: 30px;
+    }
+
+    .container {
+        background-color: #ffffff;
+        padding: 30px;
+        border-radius: 10px;
+    }
+
+    .text-uppercase {
+        font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, cursive;
+        text-align: center;
+        color: #3b5fc9;
+        font-size: 22px;
+        font-weight: bold;
+    }
+
+    /* ✅ TABLE STYLE (like 2nd image) */
+    table {
+        width: 80%;
+        margin: 20px auto;
+        border-collapse: collapse;
+        font-family: Arial, sans-serif;
+    }
+
+    thead {
+        background: linear-gradient(to right, #4b6cb7, #2a57b1);
+        color: white;
+    }
+
+    th {
+        padding: 15px;
+        text-align: center;
+        font-size: 16px;
+    }
+
+    td {
+        padding: 12px;
+        text-align: center;
+        font-size: 15px;
+        color: #333;
+    }
+
+    tr:nth-child(even) {
+        background-color: #e9edf5;
+    }
+
+    tr:hover {
+        background-color: #d6defa;
+    }
+</style>
+
+<body>
+<div class="container-fluid">
+    <div class="container">
+
+        <div class="row">
+            <div class="col-md-12">
+
+                <form method="POST">
+                    {% csrf_token %}
+
+                    <p class="text-uppercase">
+                        Disaster Datasets Trained and Tested Results
+                    </p>
+
+                    <hr>
+
+                    <div>
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Model Type</th>
+                                    <th>Accuracy (%)</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                {% for object in objs %}
+                                <tr>
+                                    <td>{{ object.names }}</td>
+                                    <td>{{ object.ratio|floatformat:2 }}</td>
+                                </tr>
+                                {% endfor %}
+                            </tbody>
+                        </table>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}

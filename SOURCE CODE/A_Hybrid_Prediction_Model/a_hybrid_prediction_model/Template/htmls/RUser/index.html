@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Disaster Prediction System</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* GLOBAL */
+body {
+    margin: 0;
+    font-family: Arial;
+    background: url("{% static 'images/bgd.png' %}") no-repeat center center fixed;
+    background-size: cover;
+}
+body::before {
+    content: "";
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+/* HEADER */
+.header {
+    text-align: center;
+    padding: 25px;
+    font-size: 26px;
+    font-weight: 600;
+    color: #3c75e7;
+}
+
+/* NAVBAR */
+.navbar {
+    width: 90%;
+    margin: auto;
+    background: linear-gradient(90deg, #0059ff, #3333ff);
+    border-radius: 12px;
+    padding: 12px;
+    text-align: center;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.navbar a:hover {
+    opacity: 0.8;
+}
+
+/* HERO SECTION */
+.hero {
+    width: 90%;
+    margin: 30px auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+/* LEFT TEXT */
+.hero-text {
+    width: 50%;
+}
+
+.hero-text h2 {
+    font-size: 28px;
+    color: #4e73df;
+}
+
+.hero-text p {
+    color: #f8f5f5;
+    line-height: 1.8;
+}
+
+/* RIGHT IMAGE */
+.hero-img img {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 12px;
+}
+
+/* CARDS */
+.cards {
+    width: 90%;
+    margin: 30px auto;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: white;
+    width: 280px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+.card h3 {
+    color: #4e73df;
+}
+
+.card p {
+    font-size: 14px;
+    color: #666;
+}
+
+/* FOOTER */
+.footer {
+    width: 90%;
+    margin: 40px auto;
+    text-align: center;
+    padding: 15px;
+    background: linear-gradient(90deg, #0059ff, #5233ff);
+    border-radius: 10px;
+    color: white;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+AN AI AND GEOSPATIAL-BASED HYBRID MODEL FOR DISASTER PREDICTION AND MANAGEMENT
+</div>
+
+
+<div class="navbar">
+    <a href="{% url 'index' %}">Home</a>
+    <a href="{% url 'login' %}">Remote User</a>
+    <a href="{% url 'serviceproviderlogin' %}">Service Provider</a>
+</div>
+
+<!-- HERO SECTION -->
+<div class="hero">
+
+    <div class="hero-text">
+        <h2>Disaster Prediction Overview</h2>
+        <p>
+            This system uses advanced AI and geospatial analysis to predict disasters such as floods,
+            earthquakes, and wildfires. By combining machine learning models like NN, SVM, and Gradient Boosting,
+            the system ensures accurate and timely predictions for better disaster management.
+        </p>
+    </div>
+
+    <div class="hero-img">
+        <img src="{% static 'images/img1.jpg' %}" alt="Disaster Image">
+    </div>
+
+</div>
+
+<!-- CARDS SECTION -->
+<div class="cards">
+
+    <div class="card">
+        <h3>Flood Prediction</h3>
+        <p>Predict flood-prone areas using historical and geospatial data.</p>
+    </div>
+
+    <div class="card">
+        <h3>Earthquake Analysis</h3>
+        <p>Analyze seismic data to estimate earthquake risks and impact.</p>
+    </div>
+
+    <div class="card">
+        <h3>AI Models</h3>
+        <p>Utilizes Neural network, SVM, and Gradient Boosting for high accuracy.</p>
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+    Home | Remote User | Service Provider
+</div>
+
+</body>
+</html>
