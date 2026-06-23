@@ -160,7 +160,7 @@ This project combines Artificial Intelligence and Geospatial Analysis to predict
 
 ## Team Members
 
-* Sadi Likhitha 
+* Team Leader - Sadi Likhitha 
 * V.Vinay
 * R.Sriyamsh
 * S.Nikil Kumar
